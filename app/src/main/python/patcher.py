@@ -222,15 +222,20 @@ def patch_bundle(bundle_bytes: bytes, bundle_key: str) -> bytes:
             if _is_allowed_text_asset(asset_name):
                 script_bytes = data.m_Script
                 text_str = script_bytes.decode("utf-8", errors="ignore") if isinstance(script_bytes, bytes) else str(script_bytes)
-                try:
-                    parsed = json.loads(text_str)
-                    _patch_json_node(parsed)
-                    new_text = json.dumps(parsed, ensure_ascii=False)
-                    data.m_Script = new_text.encode("utf-8") if isinstance(script_bytes, bytes) else new_text
-                    data.save()
-                    modified = True
-                except Exception:
-                    pass
+                del text_str
+                gc.collect()
+                # إعادة قراءة النص فقط عند الحاجة لتقليل الرام
+                s_bytes = data.m_Script
+                parsed = json.loads(s_bytes.decode("utf-8", errors="ignore") if isinstance(s_bytes, bytes) else str(s_bytes))
+                del s_bytes
+                _patch_json_node(parsed)
+                new_text = json.dumps(parsed, ensure_ascii=False)
+                del parsed
+                gc.collect()
+                data.m_Script = new_text.encode("utf-8") if isinstance(script_bytes, bytes) else new_text
+                del new_text
+                data.save()
+                modified = True
 
         elif obj.type.name == "MonoBehaviour":
             pid = obj.path_id

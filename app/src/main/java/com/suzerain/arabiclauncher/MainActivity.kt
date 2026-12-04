@@ -202,6 +202,7 @@ class MainActivity : AppCompatActivity() {
                         val origBytes = zip.getInputStream(entry).use { it.readBytes() }
                         val patchedObj = patcher.callAttr("patch_bundle", origBytes, matchedKey)
                         val patchedBytes = patchedObj.toJava(ByteArray::class.java)
+                        appendLog(" -> ${origBytes.size}B => ${patchedBytes.size}B")
                         writer.writeEntryBytes(name, method, patchedBytes)
                     } else {
                         zip.getInputStream(entry).use { stream ->
