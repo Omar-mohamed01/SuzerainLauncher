@@ -1,0 +1,912 @@
+[
+  {
+    "type": "TextAsset",
+    "name": "CodexEntryData",
+    "bundle": "assets/aa/Android/0182879302109110f0e6b82761bc440f.bundle",
+    "size": 1664583,
+    "path_id": 8608344576886174239
+  },
+  {
+    "type": "TextAsset",
+    "name": "_GameFlow",
+    "bundle": "assets/aa/Android/08f191377efb07202bde0d98597c4309.bundle",
+    "size": 74027,
+    "path_id": 44860327895205671
+  },
+  {
+    "type": "TextAsset",
+    "name": "AnalyticsEventData",
+    "bundle": "assets/aa/Android/0fd49557c26f2ae0564c693c2bc4a202.bundle",
+    "size": 29990,
+    "path_id": 5029531035975149843
+  },
+  {
+    "type": "TextAsset",
+    "name": "ConnectionsPanelData",
+    "bundle": "assets/aa/Android/135934ee3a785ae673123105b113fe70.bundle",
+    "size": 1239,
+    "path_id": 4679447711892154297
+  },
+  {
+    "type": "TextAsset",
+    "name": "MapSegmentData",
+    "bundle": "assets/aa/Android/15132393fff24fb872c3bb728453c400.bundle",
+    "size": 17309,
+    "path_id": -5201747449471311422
+  },
+  {
+    "type": "TextAsset",
+    "name": "ConditionalAchievementData",
+    "bundle": "assets/aa/Android/1b28ebb210c5dd4a8c0ba2ca4de1e0fc.bundle",
+    "size": 10576,
+    "path_id": -713558080649268020
+  },
+  {
+    "type": "TextAsset",
+    "name": "CompassConfigurationData",
+    "bundle": "assets/aa/Android/1c91305ad83f1b9ceec68235afb00b78.bundle",
+    "size": 2167,
+    "path_id": -6713512731161207467
+  },
+  {
+    "type": "TextAsset",
+    "name": "_Variables",
+    "bundle": "assets/aa/Android/20e0e50ec0553bec1ffc56ee6b5fc562.bundle",
+    "size": 3529379,
+    "path_id": -1225377014041125499
+  },
+  {
+    "type": "TextAsset",
+    "name": "TimelineElementData",
+    "bundle": "assets/aa/Android/29d3cb71ce9797d1ce39bc230337c662.bundle",
+    "size": 17299,
+    "path_id": -492012498535908454
+  },
+  {
+    "type": "TextAsset",
+    "name": "MultipleChoicePageData",
+    "bundle": "assets/aa/Android/2a68839cd880cf68038a2c6589f0507a.bundle",
+    "size": 50326,
+    "path_id": -7117124756639001697
+  },
+  {
+    "type": "TextAsset",
+    "name": "profileConfig",
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "size": 893,
+    "path_id": 195
+  },
+  {
+    "type": "TextAsset",
+    "name": "offersConfig",
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "size": 4398,
+    "path_id": 196
+  },
+  {
+    "type": "TextAsset",
+    "name": "storeItemsConfig",
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "size": 8679,
+    "path_id": 197
+  },
+  {
+    "type": "TextAsset",
+    "name": "levelsConfig",
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "size": 2236,
+    "path_id": 198
+  },
+  {
+    "type": "TextAsset",
+    "name": "Credits_NeutralLens",
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "size": 4634,
+    "path_id": 199
+  },
+  {
+    "type": "TextAsset",
+    "name": "Credits_Sordland",
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "size": 4098,
+    "path_id": 200
+  },
+  {
+    "type": "TextAsset",
+    "name": "achievementsConfig",
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "size": 31075,
+    "path_id": 201
+  },
+  {
+    "type": "TextAsset",
+    "name": "giftCodesConfig",
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "size": 505,
+    "path_id": 202
+  },
+  {
+    "type": "TextAsset",
+    "name": "Credits_Rizia",
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "size": 4617,
+    "path_id": 203
+  },
+  {
+    "type": "TextAsset",
+    "name": "bannedNamesConfig",
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "size": 49,
+    "path_id": 204
+  },
+  {
+    "type": "TextAsset",
+    "name": "turnsConfig",
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "size": 572,
+    "path_id": 205
+  },
+  {
+    "type": "TextAsset",
+    "name": "MultipleChoiceOptionData",
+    "bundle": "assets/aa/Android/30aadc10ec0aee29175a615b94487c22.bundle",
+    "size": 98889,
+    "path_id": -6736222117416485313
+  },
+  {
+    "type": "TextAsset",
+    "name": "profileConfig",
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "size": 893,
+    "path_id": 127
+  },
+  {
+    "type": "TextAsset",
+    "name": "offersConfig",
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "size": 4398,
+    "path_id": 128
+  },
+  {
+    "type": "TextAsset",
+    "name": "storeItemsConfig",
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "size": 8679,
+    "path_id": 129
+  },
+  {
+    "type": "TextAsset",
+    "name": "levelsConfig",
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "size": 2236,
+    "path_id": 130
+  },
+  {
+    "type": "TextAsset",
+    "name": "Credits_NeutralLens",
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "size": 4634,
+    "path_id": 131
+  },
+  {
+    "type": "TextAsset",
+    "name": "Credits_Sordland",
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "size": 4098,
+    "path_id": 132
+  },
+  {
+    "type": "TextAsset",
+    "name": "achievementsConfig",
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "size": 31075,
+    "path_id": 133
+  },
+  {
+    "type": "TextAsset",
+    "name": "giftCodesConfig",
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "size": 505,
+    "path_id": 134
+  },
+  {
+    "type": "TextAsset",
+    "name": "Credits_Rizia",
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "size": 4617,
+    "path_id": 135
+  },
+  {
+    "type": "TextAsset",
+    "name": "bannedNamesConfig",
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "size": 49,
+    "path_id": 136
+  },
+  {
+    "type": "TextAsset",
+    "name": "turnsConfig",
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "size": 572,
+    "path_id": 137
+  },
+  {
+    "type": "TextAsset",
+    "name": "CompositionData",
+    "bundle": "assets/aa/Android/42e738ed5d21eede3c7189b5bf43dde4.bundle",
+    "size": 22715,
+    "path_id": 4214395811592245169
+  },
+  {
+    "type": "TextAsset",
+    "name": "OperationData",
+    "bundle": "assets/aa/Android/463a230b4360073948e510c65b8c9e43.bundle",
+    "size": 5399,
+    "path_id": 2969498803670477017
+  },
+  {
+    "type": "TextAsset",
+    "name": "CountryDetailsDemographicData",
+    "bundle": "assets/aa/Android/4a44f301133902ca62870222469ae4a6.bundle",
+    "size": 9689,
+    "path_id": 4206947367940455996
+  },
+  {
+    "type": "TextAsset",
+    "name": "CompositionPageData",
+    "bundle": "assets/aa/Android/4ba26b5a1aec43eb6d698c5fa635fb6c.bundle",
+    "size": 2909,
+    "path_id": -4264302544076689884
+  },
+  {
+    "type": "TextAsset",
+    "name": "FlowConditionData",
+    "bundle": "assets/aa/Android/4bd21891440666ec00b03bc7e138a390.bundle",
+    "size": 25915288,
+    "path_id": -2306886140531075548
+  },
+  {
+    "type": "TextAsset",
+    "name": "FlowDialogueData",
+    "bundle": "assets/aa/Android/50197a9c9f1fcf7432b563b9103c1553.bundle",
+    "size": 371594,
+    "path_id": 683310514193774858
+  },
+  {
+    "type": "TextAsset",
+    "name": "AdvisorsPageData",
+    "bundle": "assets/aa/Android/516535542646f150245f3b96245f1a57.bundle",
+    "size": 1923,
+    "path_id": 1221143288898977924
+  },
+  {
+    "type": "TextAsset",
+    "name": "TooltipData",
+    "bundle": "assets/aa/Android/54b8b90ca0b1eff01541cb6de9ad6ede.bundle",
+    "size": 30019,
+    "path_id": -6106438415749830598
+  },
+  {
+    "type": "TextAsset",
+    "name": "DLCCollectionItemData",
+    "bundle": "assets/aa/Android/5a0856cecccb52b6df25b2d2025130c7.bundle",
+    "size": 2043,
+    "path_id": 8633091874057822621
+  },
+  {
+    "type": "TextAsset",
+    "name": "CharacterCustomizationTypeData",
+    "bundle": "assets/aa/Android/5ca137ef6b3b2dedef73e9af1dc80f77.bundle",
+    "size": 11888,
+    "path_id": 8199106799469724312
+  },
+  {
+    "type": "TextAsset",
+    "name": "SummaryData",
+    "bundle": "assets/aa/Android/60717e69f98cf01004820964f638247a.bundle",
+    "size": 2215,
+    "path_id": -323770004925159193
+  },
+  {
+    "type": "TextAsset",
+    "name": "TokenStatusEffectData",
+    "bundle": "assets/aa/Android/66107e8b7c7e2a49792f38de8149276a.bundle",
+    "size": 379643,
+    "path_id": -2932671450803747967
+  },
+  {
+    "type": "TextAsset",
+    "name": "CountryDetailsPanelData",
+    "bundle": "assets/aa/Android/6680d18aca280f823cc465b5e0f28535.bundle",
+    "size": 2796,
+    "path_id": -1530171287855604666
+  },
+  {
+    "type": "TextAsset",
+    "name": "SituationData",
+    "bundle": "assets/aa/Android/68cea9b07e0698f7b356b2c0cea6e25b.bundle",
+    "size": 646821,
+    "path_id": 9209216538472328495
+  },
+  {
+    "type": "TextAsset",
+    "name": "profileConfig",
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "size": 893,
+    "path_id": 78
+  },
+  {
+    "type": "TextAsset",
+    "name": "offersConfig",
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "size": 4398,
+    "path_id": 79
+  },
+  {
+    "type": "TextAsset",
+    "name": "storeItemsConfig",
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "size": 8679,
+    "path_id": 80
+  },
+  {
+    "type": "TextAsset",
+    "name": "levelsConfig",
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "size": 2236,
+    "path_id": 81
+  },
+  {
+    "type": "TextAsset",
+    "name": "Credits_NeutralLens",
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "size": 4634,
+    "path_id": 82
+  },
+  {
+    "type": "TextAsset",
+    "name": "Credits_Sordland",
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "size": 4098,
+    "path_id": 83
+  },
+  {
+    "type": "TextAsset",
+    "name": "achievementsConfig",
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "size": 31075,
+    "path_id": 84
+  },
+  {
+    "type": "TextAsset",
+    "name": "giftCodesConfig",
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "size": 505,
+    "path_id": 85
+  },
+  {
+    "type": "TextAsset",
+    "name": "Credits_Rizia",
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "size": 4617,
+    "path_id": 86
+  },
+  {
+    "type": "TextAsset",
+    "name": "bannedNamesConfig",
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "size": 49,
+    "path_id": 87
+  },
+  {
+    "type": "TextAsset",
+    "name": "turnsConfig",
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "size": 572,
+    "path_id": 88
+  },
+  {
+    "type": "TextAsset",
+    "name": "OneTimeDecreesPanelData",
+    "bundle": "assets/aa/Android/6f5b4be8b8cf24603d0a85ffc060fc9e.bundle",
+    "size": 743,
+    "path_id": 5248950069794525605
+  },
+  {
+    "type": "TextAsset",
+    "name": "NarrationData",
+    "bundle": "assets/aa/Android/7009580c5591a0186d98876a49ae3272.bundle",
+    "size": 19,
+    "path_id": -3209297562010853751
+  },
+  {
+    "type": "TextAsset",
+    "name": "CompassData",
+    "bundle": "assets/aa/Android/711bff505b86d608e23451ce4740a863.bundle",
+    "size": 1309,
+    "path_id": -1436997161522300952
+  },
+  {
+    "type": "TextAsset",
+    "name": "TutorialPanelData",
+    "bundle": "assets/aa/Android/7210e7a1d39e228e5c33e4a392231c33.bundle",
+    "size": 2114,
+    "path_id": -6858436108425842806
+  },
+  {
+    "type": "TextAsset",
+    "name": "WarProductionPanelData",
+    "bundle": "assets/aa/Android/72e03589a733a5e393c26f2469a9287a.bundle",
+    "size": 629,
+    "path_id": -8433719930551999344
+  },
+  {
+    "type": "TextAsset",
+    "name": "ConditionalTokenStatusEffectGroupData",
+    "bundle": "assets/aa/Android/765efe7e5394bafdc2a58cea18f6478d.bundle",
+    "size": 15948,
+    "path_id": 5393177630205592027
+  },
+  {
+    "type": "TextAsset",
+    "name": "CodexCategoryData",
+    "bundle": "assets/aa/Android/781d64060bb94bf76cacdda7c7ba043c.bundle",
+    "size": 1716,
+    "path_id": -2508802682579530242
+  },
+  {
+    "type": "TextAsset",
+    "name": "StoryPackData",
+    "bundle": "assets/aa/Android/7c39378bf0f9bb81a542949582470add.bundle",
+    "size": 8114,
+    "path_id": 7052184641791622864
+  },
+  {
+    "type": "TextAsset",
+    "name": "CharacterDetailsPanelData",
+    "bundle": "assets/aa/Android/7e4fa255008f476d162fc2bc4c43fb6a.bundle",
+    "size": 1760,
+    "path_id": 9051049340058775209
+  },
+  {
+    "type": "TextAsset",
+    "name": "FlowFragmentData",
+    "bundle": "assets/aa/Android/7f68cbaa063bd6242885f141cefea758.bundle",
+    "size": 79943,
+    "path_id": 117073528229218001
+  },
+  {
+    "type": "TextAsset",
+    "name": "ConnectionData",
+    "bundle": "assets/aa/Android/7f9e14ab59e659ec61387dd9f9f14d2d.bundle",
+    "size": 53690,
+    "path_id": 5659202658369804039
+  },
+  {
+    "type": "TextAsset",
+    "name": "CompassTitleData",
+    "bundle": "assets/aa/Android/8049a7156960387b323a41117761a5bf.bundle",
+    "size": 8003,
+    "path_id": -8228271466505904759
+  },
+  {
+    "type": "TextAsset",
+    "name": "TimelineData",
+    "bundle": "assets/aa/Android/811b85f41989dd96fc7cf5d06840d0e1.bundle",
+    "size": 2684,
+    "path_id": 6778336347169488066
+  },
+  {
+    "type": "TextAsset",
+    "name": "DecisionData",
+    "bundle": "assets/aa/Android/8464ceb0d103212fe71e4726336a0997.bundle",
+    "size": 883928,
+    "path_id": 5757198211084615906
+  },
+  {
+    "type": "TextAsset",
+    "name": "NewsData",
+    "bundle": "assets/aa/Android/85055bb8bd949f81737d880b5c9b15a7.bundle",
+    "size": 4261729,
+    "path_id": 6666566615883627031
+  },
+  {
+    "type": "TextAsset",
+    "name": "CompassCharacterData",
+    "bundle": "assets/aa/Android/87ad599a076ad1e3eb774cc81504b2a1.bundle",
+    "size": 17040,
+    "path_id": 6331697650178651723
+  },
+  {
+    "type": "TextAsset",
+    "name": "CharacterDetailsSectionData",
+    "bundle": "assets/aa/Android/8ccb50abda33f77c30320729b2ef6625.bundle",
+    "size": 30912,
+    "path_id": -4433595934735702666
+  },
+  {
+    "type": "TextAsset",
+    "name": "ConversationData",
+    "bundle": "assets/aa/Android/8fa6817c502f61dfaa6e7c62938a2822.bundle",
+    "size": 261639,
+    "path_id": 4346020361643670688
+  },
+  {
+    "type": "TextAsset",
+    "name": "ConnectionPositionData",
+    "bundle": "assets/aa/Android/90cfdafe0f060f38c78967b109a64b8d.bundle",
+    "size": 23636,
+    "path_id": 3108082163512459803
+  },
+  {
+    "type": "TextAsset",
+    "name": "HUDTextStatData",
+    "bundle": "assets/aa/Android/9875d07914dd69fba3c5c912bcdcecdc.bundle",
+    "size": 847,
+    "path_id": 7098310735390384814
+  },
+  {
+    "type": "TextAsset",
+    "name": "ReportData",
+    "bundle": "assets/aa/Android/9a0c2467d0285e76cd907eb8e0d8c44e.bundle",
+    "size": 2255302,
+    "path_id": 3934446406856291683
+  },
+  {
+    "type": "TextAsset",
+    "name": "CompassCharacterGroupData",
+    "bundle": "assets/aa/Android/a1dad7bf7a0f545829a96c960e47d3fa.bundle",
+    "size": 2728,
+    "path_id": -5168454111231952531
+  },
+  {
+    "type": "MonoBehaviour",
+    "name": "NotoSerifThai-Regular SDF",
+    "bundle": "assets/aa/Android/a804fe2ccf86a57fb1952439820bc24c.bundle",
+    "path_id": -7637120241617865386
+  },
+  {
+    "type": "Font",
+    "name": "NotoSerifJP-Regular",
+    "bundle": "assets/aa/Android/a804fe2ccf86a57fb1952439820bc24c.bundle",
+    "path_id": -4903774007215164522
+  },
+  {
+    "type": "Font",
+    "name": "NotoSerifThai-Regular",
+    "bundle": "assets/aa/Android/a804fe2ccf86a57fb1952439820bc24c.bundle",
+    "path_id": -4313385664900853109
+  },
+  {
+    "type": "Font",
+    "name": "NotoSerifKR-Regular",
+    "bundle": "assets/aa/Android/a804fe2ccf86a57fb1952439820bc24c.bundle",
+    "path_id": -3204102002394231435
+  },
+  {
+    "type": "MonoBehaviour",
+    "name": "NotoSerifSC-Regular SDF",
+    "bundle": "assets/aa/Android/a804fe2ccf86a57fb1952439820bc24c.bundle",
+    "path_id": -2256641009330918385
+  },
+  {
+    "type": "Font",
+    "name": "NotoSerif-Regular",
+    "bundle": "assets/aa/Android/a804fe2ccf86a57fb1952439820bc24c.bundle",
+    "path_id": -2054576673234442495
+  },
+  {
+    "type": "MonoBehaviour",
+    "name": "NotoSansArabic-Regular SDF",
+    "bundle": "assets/aa/Android/a804fe2ccf86a57fb1952439820bc24c.bundle",
+    "path_id": -1914685362534697285
+  },
+  {
+    "type": "MonoBehaviour",
+    "name": "NotoSerifKR-Regular SDF",
+    "bundle": "assets/aa/Android/a804fe2ccf86a57fb1952439820bc24c.bundle",
+    "path_id": -822975796381155993
+  },
+  {
+    "type": "MonoBehaviour",
+    "name": "NotoSerifJP-Regular SDF",
+    "bundle": "assets/aa/Android/a804fe2ccf86a57fb1952439820bc24c.bundle",
+    "path_id": 195883846687544639
+  },
+  {
+    "type": "MonoBehaviour",
+    "name": "NotoSansBengali-Regular SDF",
+    "bundle": "assets/aa/Android/a804fe2ccf86a57fb1952439820bc24c.bundle",
+    "path_id": 777772193569718667
+  },
+  {
+    "type": "Font",
+    "name": "NotoSerifSC-Regular",
+    "bundle": "assets/aa/Android/a804fe2ccf86a57fb1952439820bc24c.bundle",
+    "path_id": 1594979863835932904
+  },
+  {
+    "type": "MonoBehaviour",
+    "name": "NotoSansDevanagari-Regular SDF",
+    "bundle": "assets/aa/Android/a804fe2ccf86a57fb1952439820bc24c.bundle",
+    "path_id": 3437407580984459327
+  },
+  {
+    "type": "Font",
+    "name": "NotoSansArabic-Regular",
+    "bundle": "assets/aa/Android/a804fe2ccf86a57fb1952439820bc24c.bundle",
+    "path_id": 5963824796102421488
+  },
+  {
+    "type": "MonoBehaviour",
+    "name": "NotoSerif-Regular SDF",
+    "bundle": "assets/aa/Android/a804fe2ccf86a57fb1952439820bc24c.bundle",
+    "path_id": 6998259780028875434
+  },
+  {
+    "type": "TextAsset",
+    "name": "WarFragmentData",
+    "bundle": "assets/aa/Android/aab344e2867ade6c9383fb17fb3b0359.bundle",
+    "size": 8385,
+    "path_id": -5752324237315545916
+  },
+  {
+    "type": "TextAsset",
+    "name": "_Barks",
+    "bundle": "assets/aa/Android/b1478dc048aa8f10f0d5ff97af5c9220.bundle",
+    "size": 21,
+    "path_id": -7750741972116188561
+  },
+  {
+    "type": "TextAsset",
+    "name": "DecreeData",
+    "bundle": "assets/aa/Android/b2e9e0c1f43b82a1ef8eebc90190122d.bundle",
+    "size": 653982,
+    "path_id": 1976176566409677278
+  },
+  {
+    "type": "TextAsset",
+    "name": "SummarySegmentData",
+    "bundle": "assets/aa/Android/b39cb42f2189e4a05c70a0ef07b6adb7.bundle",
+    "size": 71240,
+    "path_id": -1824424243019134295
+  },
+  {
+    "type": "TextAsset",
+    "name": "DecreeApprovalData",
+    "bundle": "assets/aa/Android/b569d82eb7b8d0bc7449a0cf079f57ae.bundle",
+    "size": 1328865,
+    "path_id": -5715528433145167916
+  },
+  {
+    "type": "TextAsset",
+    "name": "CollectionItemData",
+    "bundle": "assets/aa/Android/b5f866266c43aa9baccf374649ac8dfd.bundle",
+    "size": 45145,
+    "path_id": -4929175190748173797
+  },
+  {
+    "type": "TextAsset",
+    "name": "ReusableDecreesPanelData",
+    "bundle": "assets/aa/Android/b978a77c2427f442205c05b0a8094598.bundle",
+    "size": 670,
+    "path_id": -3854235948459341457
+  },
+  {
+    "type": "TextAsset",
+    "name": "PagedDecisionPanelData",
+    "bundle": "assets/aa/Android/bd36d3a0f264fe12e6d054fcb8732701.bundle",
+    "size": 21498,
+    "path_id": -8809918419973311050
+  },
+  {
+    "type": "TextAsset",
+    "name": "CarouselChoiceOptionData",
+    "bundle": "assets/aa/Android/bd6b3ae8720262c7f822c2ffc574a2ce.bundle",
+    "size": 81242,
+    "path_id": -8369805443327430020
+  },
+  {
+    "type": "TextAsset",
+    "name": "CharacterCustomizationOptionData",
+    "bundle": "assets/aa/Android/be1eb4066f0c212f5fa970e87239f71e.bundle",
+    "size": 54448,
+    "path_id": -7379491613252245645
+  },
+  {
+    "type": "TextAsset",
+    "name": "HUDPeriodicStatModifierData",
+    "bundle": "assets/aa/Android/bfb25c6b7403d6a049b6fa704a728e57.bundle",
+    "size": 95602,
+    "path_id": -8484655068493247610
+  },
+  {
+    "type": "TextAsset",
+    "name": "HUDStatData",
+    "bundle": "assets/aa/Android/c2bf7695573d29bc1e11f63f54bd22f8.bundle",
+    "size": 16765,
+    "path_id": -9222629668438004161
+  },
+  {
+    "type": "TextAsset",
+    "name": "FactionData",
+    "bundle": "assets/aa/Android/c68beb1e9251fe1ca76662f8ce50234c.bundle",
+    "size": 4830,
+    "path_id": 6487952034814700297
+  },
+  {
+    "type": "TextAsset",
+    "name": "TutorialPageData",
+    "bundle": "assets/aa/Android/c83ab980673d91438660669c6b32e117.bundle",
+    "size": 17988,
+    "path_id": -6306794285810056827
+  },
+  {
+    "type": "TextAsset",
+    "name": "FlowInstructionData",
+    "bundle": "assets/aa/Android/cd6e7f20a6f4f4a42c4ce006fe779446.bundle",
+    "size": 13476497,
+    "path_id": -484421374467905673
+  },
+  {
+    "type": "TextAsset",
+    "name": "FlowJumpData",
+    "bundle": "assets/aa/Android/cdb07fb34362309a777af4e783c319bf.bundle",
+    "size": 1087780,
+    "path_id": -3164212061096003548
+  },
+  {
+    "type": "TextAsset",
+    "name": "FlowDialogueFragmentData",
+    "bundle": "assets/aa/Android/ce642e836fd738e169f308ac1381effe.bundle",
+    "size": 105915535,
+    "path_id": -2798875629832361302
+  },
+  {
+    "type": "TextAsset",
+    "name": "BillData",
+    "bundle": "assets/aa/Android/cff9c448856bb071c63458f048555553.bundle",
+    "size": 78921,
+    "path_id": -5618798931517287133
+  },
+  {
+    "type": "TextAsset",
+    "name": "CharacterData",
+    "bundle": "assets/aa/Android/cffa69d8852527e9c8980a5036f4937c.bundle",
+    "size": 62806,
+    "path_id": 5537368443227000939
+  },
+  {
+    "type": "TextAsset",
+    "name": "CodexTopicData",
+    "bundle": "assets/aa/Android/d596ae2c5e561395a48fc9375fc82780.bundle",
+    "size": 11566,
+    "path_id": -2367348756438930082
+  },
+  {
+    "type": "TextAsset",
+    "name": "HUDPanelData",
+    "bundle": "assets/aa/Android/d8876c6e5d71467797fe3fc098302e44.bundle",
+    "size": 962,
+    "path_id": 2066428735113027985
+  },
+  {
+    "type": "TextAsset",
+    "name": "MapTokenData",
+    "bundle": "assets/aa/Android/d8d5946b65afce82d5696ff052f8c271.bundle",
+    "size": 225245,
+    "path_id": -8894526322834580072
+  },
+  {
+    "type": "TextAsset",
+    "name": "FlowHubData",
+    "bundle": "assets/aa/Android/d9439bcdbe1e7e1f18381f06a11409ca.bundle",
+    "size": 581214,
+    "path_id": -1743350566163291350
+  },
+  {
+    "type": "TextAsset",
+    "name": "JournalEntryData",
+    "bundle": "assets/aa/Android/d9dde57116379e1a77e1e6f3c43b2ad2.bundle",
+    "size": 1519740,
+    "path_id": -8415198773499326205
+  },
+  {
+    "type": "TextAsset",
+    "name": "PolicyData",
+    "bundle": "assets/aa/Android/dc5ad6510b60aa118c8114e08e760b4e.bundle",
+    "size": 379020,
+    "path_id": -8941543807127749824
+  },
+  {
+    "type": "TextAsset",
+    "name": "MapLayerData",
+    "bundle": "assets/aa/Android/def1a4d8cde1b7fd2d225e4f36e96c84.bundle",
+    "size": 14886,
+    "path_id": 7373515906578563449
+  },
+  {
+    "type": "TextAsset",
+    "name": "CharacterCustomizationPanelData",
+    "bundle": "assets/aa/Android/e0f106837d57e020fc19c7dc02f28ff7.bundle",
+    "size": 2893,
+    "path_id": -3984721938116441595
+  },
+  {
+    "type": "TextAsset",
+    "name": "DecreeApprovalCharacterData",
+    "bundle": "assets/aa/Android/eb18d61cb07baff82bbe3f6ca48eacbc.bundle",
+    "size": 8668,
+    "path_id": 7038782405729507310
+  },
+  {
+    "type": "TextAsset",
+    "name": "FactionsPageData",
+    "bundle": "assets/aa/Android/ef47ba085d03daaa4793c82fc169efbc.bundle",
+    "size": 1791,
+    "path_id": 9085536452513379317
+  },
+  {
+    "type": "TextAsset",
+    "name": "GraphPanelData",
+    "bundle": "assets/aa/Android/f1065601187b2b893222cb6eb7e08730.bundle",
+    "size": 874,
+    "path_id": -4471948855676281240
+  },
+  {
+    "type": "TextAsset",
+    "name": "NewsCategoryData",
+    "bundle": "assets/aa/Android/f17f67f5b658207325fd1c642d8648fb.bundle",
+    "size": 5912,
+    "path_id": 8260591747632436662
+  },
+  {
+    "type": "TextAsset",
+    "name": "ConditionalInstructionData",
+    "bundle": "assets/aa/Android/f42840fbdee456281ce79454b8bf9265.bundle",
+    "size": 799605,
+    "path_id": 348987336766405726
+  },
+  {
+    "type": "TextAsset",
+    "name": "ReminderPanelData",
+    "bundle": "assets/aa/Android/f55c1484fea762ef25bce685e68c62e3.bundle",
+    "size": 4810,
+    "path_id": 677355051034198517
+  },
+  {
+    "type": "TextAsset",
+    "name": "CarouselChoicePageData",
+    "bundle": "assets/aa/Android/f633e3645e32bc91b0395c35498f9d48.bundle",
+    "size": 19885,
+    "path_id": -1020633801473212363
+  },
+  {
+    "type": "TextAsset",
+    "name": "_Enums",
+    "bundle": "assets/aa/Android/fa21419ea7b985daf914e541098ea797.bundle",
+    "size": 21,
+    "path_id": -3587530008303474144
+  },
+  {
+    "type": "TextAsset",
+    "name": "FlowCommentData",
+    "bundle": "assets/aa/Android/fc2cfa2aa38b900f42666d1b8b97b8e0.bundle",
+    "size": 1615406,
+    "path_id": -3751506952334779643
+  },
+  {
+    "type": "TextAsset",
+    "name": "ArchetypeData",
+    "bundle": "assets/aa/Android/fe1d627ed5e174e404cb744fb0c187fd.bundle",
+    "size": 19931,
+    "path_id": -9153441334519938024
+  },
+  {
+    "type": "TextAsset",
+    "name": "ReminderPanelSegmentData",
+    "bundle": "assets/aa/Android/ffe51ff8c3f087d89a6a4aa741d6e26f.bundle",
+    "size": 25055,
+    "path_id": -3960663872425537526
+  }
+]

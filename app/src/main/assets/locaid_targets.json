@@ -1,0 +1,5786 @@
+[
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18208,
+    "locaId": "Deploy additional units",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18210,
+    "locaId": "Profile Name",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18253,
+    "locaId": "AVAILABLE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18361,
+    "locaId": "Characters",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18409,
+    "locaId": "You have previously signed in with ...",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18416,
+    "locaId": "Battle Ships",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18431,
+    "locaId": "Delete Personal Data",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18485,
+    "locaId": "Password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18614,
+    "locaId": "Saved on a different version",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18621,
+    "locaId": "Achievements",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18671,
+    "locaId": "Warn",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18727,
+    "locaId": "ENACTED",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18730,
+    "locaId": "Delete",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18737,
+    "locaId": "Attack",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18753,
+    "locaId": "Overview",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18798,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18834,
+    "locaId": "CAP REACHED",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18845,
+    "locaId": "PURCHASE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18853,
+    "locaId": "END",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18860,
+    "locaId": "Randomize",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18891,
+    "locaId": "News",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18893,
+    "locaId": "password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18905,
+    "locaId": "Next Entry",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18909,
+    "locaId": "Anti-Aliasing",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18922,
+    "locaId": "Enemy Turn",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18925,
+    "locaId": "Cancel",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18977,
+    "locaId": "Account Settings",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18980,
+    "locaId": "Daily Rewards",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18985,
+    "locaId": "Restore Purchases",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 18987,
+    "locaId": "None available.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19018,
+    "locaId": "Links",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19064,
+    "locaId": "Info",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19131,
+    "locaId": "Story Points",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19136,
+    "locaId": "UI Scaling\n",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19150,
+    "locaId": "Next Token/Panel",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19157,
+    "locaId": "Save",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19158,
+    "locaId": "No Internet Connection",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19161,
+    "locaId": "FOCUS COLLECTIONS PAGE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19182,
+    "locaId": "Continue with Google",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19220,
+    "locaId": "Apply",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19229,
+    "locaId": "Deselect current unit",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19236,
+    "locaId": "Render Scale",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19261,
+    "locaId": "Click to Login",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19292,
+    "locaId": "E-Mail Address",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19403,
+    "locaId": "Return",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19404,
+    "locaId": "Continue with Apple",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19423,
+    "locaId": "INFLUENCE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19527,
+    "locaId": "Tickets",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19563,
+    "locaId": "Law",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19580,
+    "locaId": "If the email is found, you will receive an email shortly.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19610,
+    "locaId": "Skip Read Dialogue Text",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19636,
+    "locaId": "COMPLETED",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19643,
+    "locaId": "BACK",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19673,
+    "locaId": "Paratrooper",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19680,
+    "locaId": "Receive news and updates from Torpor Games",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19683,
+    "locaId": "Cancel",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19743,
+    "locaId": "Typewriter",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19751,
+    "locaId": "Settings",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19774,
+    "locaId": "Bundles",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19822,
+    "locaId": "Next",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19861,
+    "locaId": "Diplomacy",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19870,
+    "locaId": "CHOOSE A POLITICAL AFFILIATION",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19887,
+    "locaId": "Master Volume",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19902,
+    "locaId": "Support",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19954,
+    "locaId": "Type here to search...",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 19973,
+    "locaId": "AFFILIATION:",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20027,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20031,
+    "locaId": "Back",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20074,
+    "locaId": "Characters",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20091,
+    "locaId": "Gift Codes",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20115,
+    "locaId": "Resolution",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20162,
+    "locaId": "X",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20167,
+    "locaId": "Past Reports",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20172,
+    "locaId": "Attack",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20177,
+    "locaId": "Decline",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20199,
+    "locaId": "INFLUENCE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20221,
+    "locaId": "Attack",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20238,
+    "locaId": "Order",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20245,
+    "locaId": "NOTABLE MEMBERS",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20272,
+    "locaId": "Order",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20301,
+    "locaId": "Sign up with Apple",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20303,
+    "locaId": "E-Mail Address",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20310,
+    "locaId": "Load",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20321,
+    "locaId": "Accept",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20333,
+    "locaId": "Trucks",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20334,
+    "locaId": "To receive your gift, enter your code below.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20359,
+    "locaId": "No decrees currently available in this category",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20376,
+    "locaId": "Gift Codes",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20392,
+    "locaId": "Story Packs",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20406,
+    "locaId": "Torpor Mode Enabled",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20430,
+    "locaId": "Profile Details",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20451,
+    "locaId": "Watch Ads",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20525,
+    "locaId": "History",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20526,
+    "locaId": "Law",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20529,
+    "locaId": "Login",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20531,
+    "locaId": "Air Support",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20549,
+    "locaId": "<size=19>(Press)</size> Hyperlinks",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20576,
+    "locaId": "AVAILABLE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20617,
+    "locaId": "Log Out",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20622,
+    "locaId": "Back to Login",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20716,
+    "locaId": "Account Settings",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20726,
+    "locaId": "Reward:",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20746,
+    "locaId": "Load Save",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20787,
+    "locaId": "Ethnicity",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20817,
+    "locaId": "new email address",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20822,
+    "locaId": "Demographics",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20833,
+    "locaId": "Economy",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20836,
+    "locaId": "code",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20839,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20883,
+    "locaId": "Collections",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20885,
+    "locaId": "Profile",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20893,
+    "locaId": "Welfare",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20903,
+    "locaId": "Religion",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20917,
+    "locaId": "You are currently playing as a guest.\nLogin to use your Suzerain profile across devices.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20920,
+    "locaId": "Continue...",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20937,
+    "locaId": "Previous Token/Panel",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20951,
+    "locaId": "Finish",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20964,
+    "locaId": "Past Reports",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 20997,
+    "locaId": "Select",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21013,
+    "locaId": "Sign",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21018,
+    "locaId": "Back",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21021,
+    "locaId": "Cancel",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21038,
+    "locaId": "Locations",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21042,
+    "locaId": "STATUS",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21058,
+    "locaId": "Religion",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21072,
+    "locaId": "password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21142,
+    "locaId": "Login",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21163,
+    "locaId": "SAVING...",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21180,
+    "locaId": "Manpower",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21186,
+    "locaId": "Options",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21214,
+    "locaId": "Previous Entry",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21221,
+    "locaId": "Organisations",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21231,
+    "locaId": "Save",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21241,
+    "locaId": "Password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21299,
+    "locaId": "Gift Codes",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21307,
+    "locaId": "Restore Defaults",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21335,
+    "locaId": "Air drop a paratrooper",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21339,
+    "locaId": "Exit",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21346,
+    "locaId": "Menu",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21350,
+    "locaId": "Graphics",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21352,
+    "locaId": "Reset Deployment",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21406,
+    "locaId": "Watch ads to earn Story Points. Use them to advance in the story.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21419,
+    "locaId": "Shadows",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21431,
+    "locaId": "Delete Analytics Data",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21455,
+    "locaId": "Zoom Out",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21461,
+    "locaId": "Defence",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21484,
+    "locaId": "Forgot Password?",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21529,
+    "locaId": "Store",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21611,
+    "locaId": "Clear\n",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21616,
+    "locaId": "Create Account",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21682,
+    "locaId": "Select to Deploy",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21782,
+    "locaId": "Hyperlinks",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21812,
+    "locaId": "Loading...",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21824,
+    "locaId": "In Training",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21851,
+    "locaId": "profile name",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21860,
+    "locaId": "Error",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21872,
+    "locaId": "Zoom In",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21877,
+    "locaId": "V Sync",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21885,
+    "locaId": "Military",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21967,
+    "locaId": "Delete Torpor Account",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 21984,
+    "locaId": "Set Password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22040,
+    "locaId": "Finish",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22047,
+    "locaId": "Organization",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22059,
+    "locaId": "Codex Entry",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22069,
+    "locaId": "Open Codex Entry",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22107,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22111,
+    "locaId": "Textures",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22152,
+    "locaId": "DEPLOYED",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22170,
+    "locaId": "Loading...",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22178,
+    "locaId": "Experience",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22232,
+    "locaId": "Minimize/Unminimize/\nOpen Profile Page",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22247,
+    "locaId": "Target FPS",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22279,
+    "locaId": "Decisions",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22281,
+    "locaId": "Torpor Mode Disabled",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22362,
+    "locaId": "Continue with Apple",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22382,
+    "locaId": "Connections",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22399,
+    "locaId": "email",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22402,
+    "locaId": "Enter save file name...",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22434,
+    "locaId": "Loading ad…\r",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22475,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22509,
+    "locaId": "Main Menu",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22541,
+    "locaId": "Story Packs",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22557,
+    "locaId": "Link Account with Email",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22574,
+    "locaId": "Welfare",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22592,
+    "locaId": "Type here to search...",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22625,
+    "locaId": "Welfare",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22682,
+    "locaId": "Select a Tile",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22694,
+    "locaId": "Incorrect email or password.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22733,
+    "locaId": "Order",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22740,
+    "locaId": "Support",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22744,
+    "locaId": "CHOOSE A PROFILE PICTURE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22756,
+    "locaId": "Tickets",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22817,
+    "locaId": "email",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22819,
+    "locaId": "Font Size",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22853,
+    "locaId": "Bomber Planes",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22875,
+    "locaId": "Ads",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22902,
+    "locaId": "email",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22947,
+    "locaId": "Achievements",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 22960,
+    "locaId": "Delete Personal Data",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23036,
+    "locaId": "Cancel Training",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23060,
+    "locaId": "Notepad",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23066,
+    "locaId": "Are you sure you want to delete Torpor Games Account?\nYou will lose your game backups and any associated data.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23110,
+    "locaId": "STORY POINTS",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23223,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23228,
+    "locaId": "MAIN MENU",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23242,
+    "locaId": "Equipment",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23258,
+    "locaId": "Window Mode",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23261,
+    "locaId": "Reward:",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23267,
+    "locaId": "Back to Login",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23286,
+    "locaId": "CHANGES OVER TIME",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23346,
+    "locaId": "Notes:",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23356,
+    "locaId": "Secondary Language (E)",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23369,
+    "locaId": "Cancel",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23374,
+    "locaId": "Sync Achievements",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23376,
+    "locaId": "ACHIEVEMENTS:",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23379,
+    "locaId": "Codex",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23416,
+    "locaId": "Re-Enter Password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23451,
+    "locaId": "Font",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23463,
+    "locaId": "Data Collection\n\nThis game collects gameplay data through Torpor Games' analytics service, A/B testing and service providers. The information gathered will aid us in enhancing game balance for a better game experience. For further information see the Torpor Games Privacy Policy.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23526,
+    "locaId": "Delete Torpor Account",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23543,
+    "locaId": "Toggle Unit Stats",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23546,
+    "locaId": "Go to Location",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23550,
+    "locaId": "E-Mail Address",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23586,
+    "locaId": "Store",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23587,
+    "locaId": "Reset Password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23595,
+    "locaId": "News",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23609,
+    "locaId": "FOCUS COLLECTIONS PAGE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23629,
+    "locaId": "Notepad",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23643,
+    "locaId": "Train",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23670,
+    "locaId": "Fighter Planes",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23680,
+    "locaId": "Map Switch/Open Login Page",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23788,
+    "locaId": "Country Overview",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23790,
+    "locaId": "password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23818,
+    "locaId": "E-Mail Address",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23823,
+    "locaId": "Reset Showcase",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23829,
+    "locaId": "ROTATE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23846,
+    "locaId": "Lighting",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23949,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23954,
+    "locaId": "Store",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 23986,
+    "locaId": "Level up by earning XP to unlock rewards and story points. \r\n\r\nGain XP through completing actions and achievements in the game.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24006,
+    "locaId": "Language",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24012,
+    "locaId": "Next",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24032,
+    "locaId": "All",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24053,
+    "locaId": "Locations",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24071,
+    "locaId": "By using this service you agree to the Torpor Games\n<link=\"https://www.torporgames.com/terms-of-service\"><color=#D9D6D6><u>Terms of Service</color></u></link> and <link=\"https://www.torporgames.com/privacy-policy\"><color=#D9D6D6><u>Privacy Policy</color></u></link>",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24089,
+    "locaId": "Reset Password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24124,
+    "locaId": "Bundles",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24132,
+    "locaId": "Tutorial",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24168,
+    "locaId": "Construction",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24174,
+    "locaId": "By using this service you agree to the Torpor Games\n<link=\"https://www.torporgames.com/\"><color=#D9D6D6><u>Terms of Service</color></u></link> and <link=\"https://www.torporgames.com/\"><color=#D9D6D6><u>Privacy Policy</color></u></link>",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24175,
+    "locaId": "EXPERIENCE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24198,
+    "locaId": "Overview",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24212,
+    "locaId": "STATUS",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24220,
+    "locaId": "SFX Volume",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24252,
+    "locaId": "Decisions",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24285,
+    "locaId": "Forgot Password?",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24296,
+    "locaId": "There is already an active scene.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24308,
+    "locaId": "Restart",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24322,
+    "locaId": "email",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24329,
+    "locaId": "Currently Active:",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24343,
+    "locaId": "CAP REACHED",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24471,
+    "locaId": "Rizia Completed",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24488,
+    "locaId": "Link Account",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24506,
+    "locaId": "Back",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24529,
+    "locaId": "Tanks",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24556,
+    "locaId": "Support",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24558,
+    "locaId": "There are no news available yet...",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24577,
+    "locaId": "E-Mail Address",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24697,
+    "locaId": "Sign up with Google",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24706,
+    "locaId": "Music Volume",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24726,
+    "locaId": "ROTATE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24748,
+    "locaId": "Deploying",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24752,
+    "locaId": "Reconnect",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24774,
+    "locaId": "Continue",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24808,
+    "locaId": "Current",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24843,
+    "locaId": "OR",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24856,
+    "locaId": "Delete",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24872,
+    "locaId": "profile name",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24893,
+    "locaId": "Journal",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24904,
+    "locaId": "Language (Q)",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24913,
+    "locaId": "Re-Enter Password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24936,
+    "locaId": "Organisations",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24964,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24968,
+    "locaId": "Cancel",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24977,
+    "locaId": "Torpor Games Privacy Policy",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 24981,
+    "locaId": "email",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25006,
+    "locaId": "SSAO",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25091,
+    "locaId": "Open City Information",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25131,
+    "locaId": "Overview",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25163,
+    "locaId": "Load Last Checkpoint",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25183,
+    "locaId": "Reinforcements",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25209,
+    "locaId": "Invade a shore tile with a marine",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25210,
+    "locaId": "No tooltips available.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25233,
+    "locaId": "Back to Codex",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25235,
+    "locaId": "Suzerain Completed",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25257,
+    "locaId": "Store",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25291,
+    "locaId": "Trade",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25294,
+    "locaId": "Map Movement/Scroll",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25321,
+    "locaId": "email",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25327,
+    "locaId": "Achievements",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25335,
+    "locaId": "Low",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25370,
+    "locaId": "Diplomacy",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25379,
+    "locaId": "Codex",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25385,
+    "locaId": "Military",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25416,
+    "locaId": "Password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25464,
+    "locaId": "FOCUS COLLECTION ITEM",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25531,
+    "locaId": "Welcome to Suzerain",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25593,
+    "locaId": "New E-Mail Address",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25629,
+    "locaId": "Submarines",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25634,
+    "locaId": "Sign",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25640,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25648,
+    "locaId": "Action Points",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25714,
+    "locaId": "Journal",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25721,
+    "locaId": "Edit Email",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25740,
+    "locaId": "Organization",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25752,
+    "locaId": "OR",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25760,
+    "locaId": "High",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25793,
+    "locaId": "SITUATIONS",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25831,
+    "locaId": "Feel free to take notes here to help you remember important points throughout the story...\n",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25849,
+    "locaId": "Defence",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25891,
+    "locaId": "MENU",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25914,
+    "locaId": "Post-processing",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25928,
+    "locaId": "Naval Invasion",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25934,
+    "locaId": "Edit Username",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 25998,
+    "locaId": "To access this page, please reconnect to the internet.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26017,
+    "locaId": "RECENT ACTIVITY",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26036,
+    "locaId": "Units",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26039,
+    "locaId": "History",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26053,
+    "locaId": "Open Demographics",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26057,
+    "locaId": "password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26074,
+    "locaId": "password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26106,
+    "locaId": "Congratulations. You've unlocked the daily reward for today.\n\n\nKeep up the good work.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26124,
+    "locaId": "Login",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26225,
+    "locaId": "Toggle whether unit stats should be displayed or not",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26258,
+    "locaId": "Cancel",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26259,
+    "locaId": "Cancel",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26304,
+    "locaId": "Cancel",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26345,
+    "locaId": "Ad Privacy Options",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26346,
+    "locaId": "POLICIES",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26357,
+    "locaId": "Economy",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26367,
+    "locaId": "FOCUS COLLECTION ITEM",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26371,
+    "locaId": "Use Story Points to start or continue playing a story. \r\n\r\nEarn more by watching ads, leveling up, and completing in-game actions.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26408,
+    "locaId": "Economy",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26496,
+    "locaId": "Torpor Account Login",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26501,
+    "locaId": "Air Strike",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26508,
+    "locaId": "Connections",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26589,
+    "locaId": "Settings",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26594,
+    "locaId": "Overview",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26656,
+    "locaId": "Torpor Account",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26657,
+    "locaId": "Fortify",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26670,
+    "locaId": "password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26676,
+    "locaId": "Watch Ads",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26722,
+    "locaId": "Continue with Google",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26860,
+    "locaId": "Profile Name",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26870,
+    "locaId": "Defence",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26934,
+    "locaId": "Analytics Consent",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26938,
+    "locaId": "Edit Email",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26953,
+    "locaId": "Finish",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/307d8cd378e8efa2bf43adab95b1b26d.bundle",
+    "path_id": 26994,
+    "locaId": "Organization",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 17920,
+    "locaId": "Connections",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 17971,
+    "locaId": "Profile Name",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18051,
+    "locaId": "Air Strike",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18062,
+    "locaId": "Fortify",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18073,
+    "locaId": "Torpor Account",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18115,
+    "locaId": "Continue with Google",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18138,
+    "locaId": "Tickets",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18204,
+    "locaId": "Settings",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18290,
+    "locaId": "Cancel",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18313,
+    "locaId": "password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18319,
+    "locaId": "Watch Ads",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18347,
+    "locaId": "Finish",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18354,
+    "locaId": "CHOOSE A POLITICAL AFFILIATION",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18355,
+    "locaId": "Torpor Account Login",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18404,
+    "locaId": "Organization",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18414,
+    "locaId": "Defence",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18438,
+    "locaId": "Bundles",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18469,
+    "locaId": "Analytics Consent",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18543,
+    "locaId": "AFFILIATION:",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18569,
+    "locaId": "MENU",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18602,
+    "locaId": "Naval Invasion",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18606,
+    "locaId": "Use Story Points to start or continue playing a story. \r\n\r\nEarn more by watching ads, leveling up, and completing in-game actions.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18610,
+    "locaId": "Post-processing",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18667,
+    "locaId": "Gift Codes",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18708,
+    "locaId": "Units",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18724,
+    "locaId": "Open Demographics",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18728,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18732,
+    "locaId": "History",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18761,
+    "locaId": "password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18765,
+    "locaId": "Toggle whether unit stats should be displayed or not",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18802,
+    "locaId": "Cancel",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18848,
+    "locaId": "INFLUENCE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18874,
+    "locaId": "Login",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18891,
+    "locaId": "Congratulations. You've unlocked the daily reward for today.\n\n\nKeep up the good work.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18901,
+    "locaId": "password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18914,
+    "locaId": "Story Packs",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18934,
+    "locaId": "FOCUS COLLECTION ITEM",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18968,
+    "locaId": "Economy",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18991,
+    "locaId": "Gift Codes",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 18996,
+    "locaId": "To receive your gift, enter your code below.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19000,
+    "locaId": "Cancel",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19048,
+    "locaId": "Economy",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19052,
+    "locaId": "POLICIES",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19054,
+    "locaId": "Ad Privacy Options",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19061,
+    "locaId": "Codex",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19070,
+    "locaId": "Diplomacy",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19087,
+    "locaId": "Military",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19110,
+    "locaId": "OR",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19167,
+    "locaId": "Low",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19190,
+    "locaId": "Profile Name",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19246,
+    "locaId": "Delete Personal Data",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19327,
+    "locaId": "FOCUS COLLECTION ITEM",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19357,
+    "locaId": "Action Points",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19358,
+    "locaId": "Achievements",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19412,
+    "locaId": "Journal",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19462,
+    "locaId": "Submarines",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19472,
+    "locaId": "Welcome to Suzerain",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19492,
+    "locaId": "Sign",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19501,
+    "locaId": "SITUATIONS",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19510,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19532,
+    "locaId": "email",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19547,
+    "locaId": "Feel free to take notes here to help you remember important points throughout the story...\n",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19551,
+    "locaId": "Defence",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19579,
+    "locaId": "Password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19600,
+    "locaId": "Organization",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19614,
+    "locaId": "High",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19639,
+    "locaId": "Cancel",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19644,
+    "locaId": "Delete",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19673,
+    "locaId": "Journal",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19690,
+    "locaId": "Language (Q)",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19734,
+    "locaId": "Current",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19778,
+    "locaId": "SSAO",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19848,
+    "locaId": "Organisations",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19851,
+    "locaId": "Daily Rewards",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19853,
+    "locaId": "Account Settings",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19879,
+    "locaId": "Cancel",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19887,
+    "locaId": "Torpor Games Privacy Policy",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19909,
+    "locaId": "email",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19920,
+    "locaId": "Overview",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19948,
+    "locaId": "Load Last Checkpoint",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 19968,
+    "locaId": "No Internet Connection",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20012,
+    "locaId": "Open City Information",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20039,
+    "locaId": "Store",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20040,
+    "locaId": "OR",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20080,
+    "locaId": "Trade",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20082,
+    "locaId": "Map Movement/Scroll",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20092,
+    "locaId": "Re-Enter Password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20097,
+    "locaId": "Reinforcements",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20112,
+    "locaId": "No tooltips available.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20113,
+    "locaId": "Invade a shore tile with a marine",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20126,
+    "locaId": "Back to Codex",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20150,
+    "locaId": "Suzerain Completed",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20168,
+    "locaId": "Currently Active:",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20186,
+    "locaId": "Sign up with Google",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20229,
+    "locaId": "Decisions",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20268,
+    "locaId": "There is already an active scene.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20291,
+    "locaId": "Restart",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20318,
+    "locaId": "E-Mail Address",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20338,
+    "locaId": "Rizia Completed",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20359,
+    "locaId": "Back",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20507,
+    "locaId": "Tanks",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20514,
+    "locaId": "Link Account",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20535,
+    "locaId": "Loading...",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20544,
+    "locaId": "There are no news available yet...",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20546,
+    "locaId": "Support",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20573,
+    "locaId": "ROTATE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20576,
+    "locaId": "Deploying",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20578,
+    "locaId": "Forgot Password?",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20614,
+    "locaId": "Continue",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20622,
+    "locaId": "Delete Torpor Account",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20661,
+    "locaId": "CAP REACHED",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20678,
+    "locaId": "email",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20687,
+    "locaId": "Music Volume",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20695,
+    "locaId": "Country Overview",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20731,
+    "locaId": "ROTATE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20741,
+    "locaId": "Reset Showcase",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20755,
+    "locaId": "Lighting",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20820,
+    "locaId": "By using this service you agree to the Torpor Games\n<link=\"https://www.torporgames.com/\"><color=#D9D6D6><u>Terms of Service</color></u></link> and <link=\"https://www.torporgames.com/\"><color=#D9D6D6><u>Privacy Policy</color></u></link>",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20822,
+    "locaId": "EXPERIENCE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20880,
+    "locaId": "Store",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20887,
+    "locaId": "Level up by earning XP to unlock rewards and story points. \r\n\r\nGain XP through completing actions and achievements in the game.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20937,
+    "locaId": "By using this service you agree to the Torpor Games\n<link=\"https://www.torporgames.com/terms-of-service\"><color=#D9D6D6><u>Terms of Service</color></u></link> and <link=\"https://www.torporgames.com/privacy-policy\"><color=#D9D6D6><u>Privacy Policy</color></u></link>",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 20970,
+    "locaId": "Locations",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21035,
+    "locaId": "email",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21037,
+    "locaId": "Language",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21059,
+    "locaId": "All",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21066,
+    "locaId": "Next",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21069,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21128,
+    "locaId": "SFX Volume",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21130,
+    "locaId": "Story Packs",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21132,
+    "locaId": "STATUS",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21153,
+    "locaId": "Link Account with Email",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21182,
+    "locaId": "E-Mail Address",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21190,
+    "locaId": "Tutorial",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21199,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21213,
+    "locaId": "Construction",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21225,
+    "locaId": "password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21234,
+    "locaId": "Equipment",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21256,
+    "locaId": "Window Mode",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21267,
+    "locaId": "Store",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21268,
+    "locaId": "CHANGES OVER TIME",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21272,
+    "locaId": "Reset Password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21357,
+    "locaId": "MAIN MENU",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21399,
+    "locaId": "Codex",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21414,
+    "locaId": "Log Out",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21466,
+    "locaId": "E-Mail Address",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21493,
+    "locaId": "Secondary Language (E)",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21495,
+    "locaId": "Notes:",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21511,
+    "locaId": "new email address",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21528,
+    "locaId": "code",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21531,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21550,
+    "locaId": "Toggle Unit Stats",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21555,
+    "locaId": "Go to Location",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21577,
+    "locaId": "Re-Enter Password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21592,
+    "locaId": "Data Collection\n\nThis game collects gameplay data through Torpor Games' analytics service, A/B testing and service providers. The information gathered will aid us in enhancing game balance for a better game experience. For further information see the Torpor Games Privacy Policy.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21596,
+    "locaId": "Font",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21639,
+    "locaId": "Account Settings",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21644,
+    "locaId": "Reward:",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21653,
+    "locaId": "Train",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21665,
+    "locaId": "Notepad",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21667,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21697,
+    "locaId": "Map Switch/Open Login Page",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21706,
+    "locaId": "Fighter Planes",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21744,
+    "locaId": "News",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21761,
+    "locaId": "FOCUS COLLECTIONS PAGE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21763,
+    "locaId": "Back to Login",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21813,
+    "locaId": "Select a Tile",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21848,
+    "locaId": "Order",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21888,
+    "locaId": "Welfare",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21892,
+    "locaId": "Cancel",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21900,
+    "locaId": "STORY POINTS",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21909,
+    "locaId": "Loading...",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21952,
+    "locaId": "Font Size",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21961,
+    "locaId": "Bomber Planes",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21970,
+    "locaId": "email",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 21983,
+    "locaId": "Ads",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 22009,
+    "locaId": "Support",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 22118,
+    "locaId": "Gift Codes",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 22153,
+    "locaId": "email",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 22259,
+    "locaId": "Cancel Training",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 22279,
+    "locaId": "Incorrect email or password.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 22308,
+    "locaId": "Notepad",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 22369,
+    "locaId": "DEPLOYED",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 22389,
+    "locaId": "Open Codex Entry",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 22444,
+    "locaId": "Textures",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 22464,
+    "locaId": "Torpor Mode Disabled",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 22466,
+    "locaId": "Decisions",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 22505,
+    "locaId": "Continue with Apple",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 22541,
+    "locaId": "Loading ad…\r",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 22574,
+    "locaId": "Target FPS",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 22585,
+    "locaId": "Minimize/Unminimize/\nOpen Profile Page",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 22598,
+    "locaId": "Reset Password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 22601,
+    "locaId": "Enter save file name...",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 22705,
+    "locaId": "Connections",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 22737,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 22764,
+    "locaId": "Welfare",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 22781,
+    "locaId": "Type here to search...",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 22794,
+    "locaId": "Overview",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 22811,
+    "locaId": "Experience",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 22843,
+    "locaId": "Bundles",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 22853,
+    "locaId": "Main Menu",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 22887,
+    "locaId": "Set Password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 22896,
+    "locaId": "Clear\n",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 22998,
+    "locaId": "profile name",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23004,
+    "locaId": "Error",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23053,
+    "locaId": "Hyperlinks",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23082,
+    "locaId": "Select to Deploy",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23131,
+    "locaId": "Military",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23149,
+    "locaId": "Zoom In",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23152,
+    "locaId": "V Sync",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23231,
+    "locaId": "In Training",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23329,
+    "locaId": "Codex Entry",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23332,
+    "locaId": "Reconnect",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23338,
+    "locaId": "Store",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23341,
+    "locaId": "Organization",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23346,
+    "locaId": "Finish",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23398,
+    "locaId": "Create Account",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23426,
+    "locaId": "STATUS",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23430,
+    "locaId": "Locations",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23440,
+    "locaId": "Religion",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23463,
+    "locaId": "Watch ads to earn Story Points. Use them to advance in the story.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23501,
+    "locaId": "Past Reports",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23522,
+    "locaId": "Select",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23523,
+    "locaId": "Forgot Password?",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23559,
+    "locaId": "Sign",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23563,
+    "locaId": "Back",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23570,
+    "locaId": "Options",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23607,
+    "locaId": "Previous Entry",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23609,
+    "locaId": "Organisations",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23623,
+    "locaId": "Save",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23662,
+    "locaId": "SAVING...",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23664,
+    "locaId": "CHOOSE A PROFILE PICTURE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23686,
+    "locaId": "Manpower",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23691,
+    "locaId": "Tickets",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23705,
+    "locaId": "Air drop a paratrooper",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23718,
+    "locaId": "Graphics",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23722,
+    "locaId": "Menu",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23731,
+    "locaId": "Exit",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23733,
+    "locaId": "Achievements",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23741,
+    "locaId": "Login",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23748,
+    "locaId": "Reset Deployment",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23768,
+    "locaId": "Delete Personal Data",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23787,
+    "locaId": "Password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23841,
+    "locaId": "Restore Defaults",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23855,
+    "locaId": "Zoom Out",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23859,
+    "locaId": "Defence",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23908,
+    "locaId": "Are you sure you want to delete Torpor Games Account?\nYou will lose your game backups and any associated data.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23947,
+    "locaId": "Delete Analytics Data",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23950,
+    "locaId": "Shadows",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 23952,
+    "locaId": "password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24020,
+    "locaId": "Reward:",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24041,
+    "locaId": "Profile Details",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24048,
+    "locaId": "Watch Ads",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24060,
+    "locaId": "You are currently playing as a guest.\nLogin to use your Suzerain profile across devices.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24123,
+    "locaId": "Cancel",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24151,
+    "locaId": "ACHIEVEMENTS:",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24152,
+    "locaId": "Sync Achievements",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24164,
+    "locaId": "<size=19>(Press)</size> Hyperlinks",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24169,
+    "locaId": "Air Support",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24174,
+    "locaId": "Law",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24176,
+    "locaId": "History",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24230,
+    "locaId": "AVAILABLE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24251,
+    "locaId": "Ethnicity",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24287,
+    "locaId": "Demographics",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24304,
+    "locaId": "Login",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24313,
+    "locaId": "Delete Torpor Account",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24324,
+    "locaId": "Economy",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24382,
+    "locaId": "Load Save",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24390,
+    "locaId": "Back to Login",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24414,
+    "locaId": "Welfare",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24429,
+    "locaId": "Religion",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24441,
+    "locaId": "Continue...",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24458,
+    "locaId": "Finish",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24464,
+    "locaId": "Previous Token/Panel",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24511,
+    "locaId": "Profile",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24518,
+    "locaId": "Collections",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24535,
+    "locaId": "Type here to search...",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24568,
+    "locaId": "Edit Username",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24584,
+    "locaId": "Sign up with Apple",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24585,
+    "locaId": "E-Mail Address",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24602,
+    "locaId": "Support",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24662,
+    "locaId": "Characters",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24688,
+    "locaId": "X",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24708,
+    "locaId": "Resolution",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24734,
+    "locaId": "Back",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24749,
+    "locaId": "To access this page, please reconnect to the internet.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24766,
+    "locaId": "RECENT ACTIVITY",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24779,
+    "locaId": "Cancel",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24800,
+    "locaId": "Order",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24804,
+    "locaId": "NOTABLE MEMBERS",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24809,
+    "locaId": "Order",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24871,
+    "locaId": "Past Reports",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24893,
+    "locaId": "Attack",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24900,
+    "locaId": "Decline",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24909,
+    "locaId": "Attack",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24923,
+    "locaId": "No decrees currently available in this category",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24967,
+    "locaId": "Torpor Mode Enabled",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24977,
+    "locaId": "Load",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 24994,
+    "locaId": "Accept",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25010,
+    "locaId": "Trucks",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25041,
+    "locaId": "Return",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25181,
+    "locaId": "Law",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25183,
+    "locaId": "Receive news and updates from Torpor Games",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25228,
+    "locaId": "BACK",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25235,
+    "locaId": "Skip Read Dialogue Text",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25281,
+    "locaId": "Settings",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25304,
+    "locaId": "Overview",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25345,
+    "locaId": "Typewriter",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25393,
+    "locaId": "COMPLETED",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25423,
+    "locaId": "If the email is found, you will receive an email shortly.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25437,
+    "locaId": "Paratrooper",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25466,
+    "locaId": "Diplomacy",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25487,
+    "locaId": "Edit Email",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25500,
+    "locaId": "Master Volume",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25555,
+    "locaId": "INFLUENCE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25568,
+    "locaId": "Continue with Apple",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25583,
+    "locaId": "Next",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25601,
+    "locaId": "News",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25612,
+    "locaId": "Next Entry",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25618,
+    "locaId": "Anti-Aliasing",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25620,
+    "locaId": "Enemy Turn",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25647,
+    "locaId": "profile name",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25664,
+    "locaId": "E-Mail Address",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25691,
+    "locaId": "Randomize",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25693,
+    "locaId": "PURCHASE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25721,
+    "locaId": "Links",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25729,
+    "locaId": "Story Points",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25785,
+    "locaId": "Continue with Google",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25797,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25827,
+    "locaId": "None available.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25829,
+    "locaId": "Restore Purchases",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25858,
+    "locaId": "Next Token/Panel",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25861,
+    "locaId": "UI Scaling\n",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25872,
+    "locaId": "FOCUS COLLECTIONS PAGE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25878,
+    "locaId": "Save",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25914,
+    "locaId": "Info",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25981,
+    "locaId": "Click to Login",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 25999,
+    "locaId": "END",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 26014,
+    "locaId": "CAP REACHED",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 26066,
+    "locaId": "Apply",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 26075,
+    "locaId": "Render Scale",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 26078,
+    "locaId": "Deselect current unit",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 26094,
+    "locaId": "password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 26146,
+    "locaId": "Warn",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 26176,
+    "locaId": "Deploy additional units",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 26242,
+    "locaId": "Achievements",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 26259,
+    "locaId": "AVAILABLE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 26355,
+    "locaId": "Characters",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 26416,
+    "locaId": "Battle Ships",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 26442,
+    "locaId": "Saved on a different version",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 26451,
+    "locaId": "Edit Email",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 26457,
+    "locaId": "You have previously signed in with ...",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 26521,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 26532,
+    "locaId": "Password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 26546,
+    "locaId": "New E-Mail Address",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 26586,
+    "locaId": "Overview",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 26694,
+    "locaId": "Delete",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 26703,
+    "locaId": "Attack",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/4182ee87c6a5799edf19c65b8e9703b3.bundle",
+    "path_id": 26708,
+    "locaId": "ENACTED",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 9837,
+    "locaId": "Profile Name",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 9921,
+    "locaId": "Continue with Google",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 9938,
+    "locaId": "Tickets",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 9945,
+    "locaId": "Enter game name...",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 9956,
+    "locaId": "FOCUS COLLECTIONS PAGE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 9962,
+    "locaId": "Select",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 9967,
+    "locaId": "Settings",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 9987,
+    "locaId": "Zoom Out",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10016,
+    "locaId": "Cancel",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10020,
+    "locaId": "Language (Q)",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10025,
+    "locaId": "password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10029,
+    "locaId": "Watch Ads",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10034,
+    "locaId": "CHOOSE A POLITICAL AFFILIATION",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10036,
+    "locaId": "Torpor Account Login",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10075,
+    "locaId": "Bundles",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10078,
+    "locaId": "SSAO",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10122,
+    "locaId": "AFFILIATION:",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10127,
+    "locaId": "<size=19>(Press)</size> Hyperlinks",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10141,
+    "locaId": "Torpor Account",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10147,
+    "locaId": "Use Story Points to start or continue playing a story. \r\n\r\nEarn more by watching ads, leveling up, and completing in-game actions.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10162,
+    "locaId": "Country",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10170,
+    "locaId": "MAIN MENU",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10176,
+    "locaId": "Gift Codes",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10197,
+    "locaId": "Back",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10212,
+    "locaId": "Suzerain Completed",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10215,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10226,
+    "locaId": "password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10235,
+    "locaId": "Delete",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10245,
+    "locaId": "Previous Token/Panel",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10260,
+    "locaId": "INFLUENCE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10272,
+    "locaId": "Login",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10280,
+    "locaId": "Congratulations. You've unlocked the daily reward for today.\n\n\nKeep up the good work.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10292,
+    "locaId": "password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10300,
+    "locaId": "Story Packs",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10333,
+    "locaId": "Gift Codes",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10337,
+    "locaId": "To receive your gift, enter your code below.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10362,
+    "locaId": "Data Collection\n\nThis game collects gameplay data through Torpor Games' analytics service, A/B testing and service providers. The information gathered will aid us in enhancing game balance for a better game experience. For further information see the Torpor Games Privacy Policy.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10401,
+    "locaId": "OR",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10433,
+    "locaId": "Prologue Choices",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10436,
+    "locaId": "Minimize/Unminimize/\nOpen Profile Page",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10448,
+    "locaId": "Profile Name",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10466,
+    "locaId": "Ad Privacy Options",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10473,
+    "locaId": "Delete Personal Data",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10477,
+    "locaId": "New Game",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10532,
+    "locaId": "Achievements",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10547,
+    "locaId": "Post-processing",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10584,
+    "locaId": "Load",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10591,
+    "locaId": "Welcome to Suzerain",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10612,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10623,
+    "locaId": "email",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10637,
+    "locaId": "Password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10665,
+    "locaId": "Cancel",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10717,
+    "locaId": "Store",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10743,
+    "locaId": "Analytics Consent",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10781,
+    "locaId": "Daily Rewards",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10782,
+    "locaId": "Account Settings",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10809,
+    "locaId": "email",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10832,
+    "locaId": "Torpor Mode",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10840,
+    "locaId": "No Internet Connection",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10845,
+    "locaId": "\"Suzerain\" is a work of fiction and any resemblance to actual persons, living or dead, or actual events is purely coincidental. While the game may illustrate various perspectives on political subjects, these depictions are purely for artistic exploration and do not indicate an endorsement or promotion of these viewpoints by the creators. \n\nThis game employs mature themes including instances of violence, death and suicide as part of its narrative.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10882,
+    "locaId": "OR",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10886,
+    "locaId": "Saved on a different version.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10894,
+    "locaId": "Zoom In",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10910,
+    "locaId": "Credits",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10913,
+    "locaId": "Re-Enter Password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10930,
+    "locaId": "This mode disables manual saving and enables achievements. You can only turn it off after completing the story once.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10966,
+    "locaId": "Sign up with Google",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 10985,
+    "locaId": "Torpor Games Privacy Policy",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11020,
+    "locaId": "E-Mail Address",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11048,
+    "locaId": "Campaign",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11049,
+    "locaId": "CONTINUE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11122,
+    "locaId": "Link Account",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11129,
+    "locaId": "Loading...",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11163,
+    "locaId": "Next Token/Panel",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11164,
+    "locaId": "Forgot Password?",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11190,
+    "locaId": "Delete Torpor Account",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11204,
+    "locaId": "CAP REACHED",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11211,
+    "locaId": "email",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11219,
+    "locaId": "Font Size",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11245,
+    "locaId": "Skip Prologue",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11254,
+    "locaId": "Font",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11288,
+    "locaId": "By using this service you agree to the Torpor Games\n<link=\"https://www.torporgames.com/\"><color=#D9D6D6><u>Terms of Service</color></u></link> and <link=\"https://www.torporgames.com/\"><color=#D9D6D6><u>Privacy Policy</color></u></link>",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11289,
+    "locaId": "EXPERIENCE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11318,
+    "locaId": "Level up by earning XP to unlock rewards and story points. \r\n\r\nGain XP through completing actions and achievements in the game.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11342,
+    "locaId": "By using this service you agree to the Torpor Games\n<link=\"https://www.torporgames.com/terms-of-service\"><color=#D9D6D6><u>Terms of Service</color></u></link> and <link=\"https://www.torporgames.com/privacy-policy\"><color=#D9D6D6><u>Privacy Policy</color></u></link>",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11351,
+    "locaId": "PURCHASE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11394,
+    "locaId": "email",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11403,
+    "locaId": "Load Archetype",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11411,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11416,
+    "locaId": "Window Mode",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11435,
+    "locaId": "Secondary Language (E)",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11454,
+    "locaId": "Story Packs",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11467,
+    "locaId": "Link Account with Email",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11486,
+    "locaId": "E-Mail Address",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11495,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11515,
+    "locaId": "password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11533,
+    "locaId": "Store",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11535,
+    "locaId": "Reset Password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11542,
+    "locaId": "Language",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11574,
+    "locaId": "New",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11592,
+    "locaId": "Leader",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11607,
+    "locaId": "Log Out",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11619,
+    "locaId": "SFX Volume",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11633,
+    "locaId": "E-Mail Address",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11655,
+    "locaId": "new email address",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11667,
+    "locaId": "code",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11669,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11692,
+    "locaId": "Re-Enter Password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11697,
+    "locaId": "Lighting",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11721,
+    "locaId": "Account Settings",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11725,
+    "locaId": "Reward:",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11727,
+    "locaId": "Rizia Completed",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11731,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11780,
+    "locaId": "Back to Login",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11849,
+    "locaId": "Cancel",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11850,
+    "locaId": "STORY POINTS",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11859,
+    "locaId": "Loading...",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11888,
+    "locaId": "Music Volume",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11894,
+    "locaId": "email",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11932,
+    "locaId": "Options",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11965,
+    "locaId": "Gift Codes",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 11988,
+    "locaId": "email",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12021,
+    "locaId": "All",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12052,
+    "locaId": "Incorrect email or password.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12098,
+    "locaId": "FOCUS COLLECTIONS PAGE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12184,
+    "locaId": "Continue with Apple",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12202,
+    "locaId": "Loading ad…\r",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12234,
+    "locaId": "Reset Password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12262,
+    "locaId": "Neutral Lens",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12312,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12327,
+    "locaId": "Story Selection",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12343,
+    "locaId": "SELECT",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12350,
+    "locaId": "LOAD",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12357,
+    "locaId": "Overview",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12364,
+    "locaId": "Experience",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12376,
+    "locaId": "Bundles",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12401,
+    "locaId": "Set Password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12405,
+    "locaId": "Restore Defaults",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12447,
+    "locaId": "Graphics",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12449,
+    "locaId": "Load Save",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12451,
+    "locaId": "Cancel",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12460,
+    "locaId": "profile name",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12461,
+    "locaId": "Delete Analytics Data",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12467,
+    "locaId": "Error",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12473,
+    "locaId": "Shadows",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12490,
+    "locaId": "New Version Available!",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12554,
+    "locaId": "Map Movement/Scroll",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12559,
+    "locaId": "Exit",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12563,
+    "locaId": "New Game Name",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12569,
+    "locaId": "Stories",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12586,
+    "locaId": "SAVING...",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12644,
+    "locaId": "Reconnect",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12647,
+    "locaId": "Store",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12673,
+    "locaId": "Create Account",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12691,
+    "locaId": "Watch ads to earn Story Points. Use them to advance in the story.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12712,
+    "locaId": "Forgot Password?",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12716,
+    "locaId": "V Sync",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12723,
+    "locaId": "ROTATE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12764,
+    "locaId": "Profile Details",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12787,
+    "locaId": "CHOOSE A PROFILE PICTURE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12805,
+    "locaId": "Tickets",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12822,
+    "locaId": "Profile",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12828,
+    "locaId": "Achievements",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12831,
+    "locaId": "Login",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12840,
+    "locaId": "Delete Personal Data",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12851,
+    "locaId": "Password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12885,
+    "locaId": "Torpor Mode Disabled",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12919,
+    "locaId": "Are you sure you want to delete Torpor Games Account?\nYou will lose your game backups and any associated data.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12937,
+    "locaId": "password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12965,
+    "locaId": "Reward:",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12988,
+    "locaId": "You must complete the Main Story once to disable Torpor Mode.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 12996,
+    "locaId": "You are currently playing as a guest.\nLogin to use your Suzerain profile across devices.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13032,
+    "locaId": "Cancel",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13044,
+    "locaId": "ACHIEVEMENTS:",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13045,
+    "locaId": "Sync Achievements",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13064,
+    "locaId": "Done",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13099,
+    "locaId": "Textures",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13104,
+    "locaId": "Import from existing completed save",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13113,
+    "locaId": "Login",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13116,
+    "locaId": "Delete Torpor Account",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13155,
+    "locaId": "Back to Login",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13157,
+    "locaId": "Accept",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13168,
+    "locaId": "Target FPS",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13179,
+    "locaId": "Rizia",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13195,
+    "locaId": "Decline",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13203,
+    "locaId": "Choose Your Own",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13205,
+    "locaId": "ROTATE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13246,
+    "locaId": "Edit Username",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13253,
+    "locaId": "Sign up with Apple",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13254,
+    "locaId": "E-Mail Address",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13308,
+    "locaId": "X",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13311,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13337,
+    "locaId": "To access this page, please reconnect to the internet.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13346,
+    "locaId": "RECENT ACTIVITY",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13356,
+    "locaId": "Cancel",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13360,
+    "locaId": "FOCUS COLLECTION ITEM",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13370,
+    "locaId": "Map Switch/Open Login Page",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13416,
+    "locaId": "PURCHASE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13435,
+    "locaId": "Collections",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13464,
+    "locaId": "Warning",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13489,
+    "locaId": "Saved on a different version",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13501,
+    "locaId": "START STORY",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13546,
+    "locaId": "UI Scaling\n",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13554,
+    "locaId": "Render Scale",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13556,
+    "locaId": "Receive news and updates from Torpor Games",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13578,
+    "locaId": "BACK",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13586,
+    "locaId": "Apply",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13608,
+    "locaId": "Settings",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13619,
+    "locaId": "Overview",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13636,
+    "locaId": "Store",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13651,
+    "locaId": "Delete",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13678,
+    "locaId": "If the email is found, you will receive an email shortly.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13683,
+    "locaId": "Anti-Aliasing",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13694,
+    "locaId": "Restore Purchases",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13697,
+    "locaId": "Choose the main character archetype for the parallel story. This will influence the story you are starting.",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13711,
+    "locaId": "Edit Email",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13724,
+    "locaId": "Latest News",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13753,
+    "locaId": "INFLUENCE",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13767,
+    "locaId": "Continue with Apple",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13808,
+    "locaId": "profile name",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13812,
+    "locaId": "Typewriter",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13818,
+    "locaId": "E-Mail Address",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13851,
+    "locaId": "Story Points",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13871,
+    "locaId": "Torpor Mode Enabled",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13880,
+    "locaId": "Sordland",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13882,
+    "locaId": "Continue with Google",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13892,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13897,
+    "locaId": "Master Volume",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 13947,
+    "locaId": "Info",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 14005,
+    "locaId": "END",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 14008,
+    "locaId": "CAP REACHED",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 14033,
+    "locaId": "Skip Read Dialogue Text",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 14036,
+    "locaId": "Loading...",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 14059,
+    "locaId": "password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 14082,
+    "locaId": "Warn",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 14101,
+    "locaId": "COMPLETED",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 14129,
+    "locaId": "Achievements",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 14131,
+    "locaId": "FOCUS COLLECTION ITEM",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 14153,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 14229,
+    "locaId": "Edit Email",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 14233,
+    "locaId": "You have previously signed in with ...",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 14272,
+    "locaId": "Confirm",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 14276,
+    "locaId": "Password",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 14284,
+    "locaId": "New E-Mail Address",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 14289,
+    "locaId": "Click to Login",
+    "m_Enabled": 1
+  },
+  {
+    "bundle": "assets/aa/Android/6aee6a9eec03342dfb050ed711e9b51d.bundle",
+    "path_id": 14341,
+    "locaId": "Resolution",
+    "m_Enabled": 1
+  }
+]
