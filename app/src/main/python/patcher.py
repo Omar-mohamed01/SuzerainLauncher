@@ -1,14 +1,14 @@
-import gc
-import json
-import os
-import re
-import textwrap
-
 import sys
 import types
 for _opt in ("etcpak", "texture2ddecoder", "astc_encoder", "pyfmodex", "fmod_toolkit"):
     if _opt not in sys.modules:
         sys.modules[_opt] = types.ModuleType(_opt)
+
+import gc
+import json
+import os
+import re
+import textwrap
 
 import UnityPy
 import arabic_reshaper
@@ -55,10 +55,9 @@ ALLOWED_TEXT_ASSET_PREFIXES = (
     "SummaryData",
 )
 
-DISPLAY_FIELDS = {
-    "title", "subtitle", "text", "description", "summary", "header",
-    "body", "name", "displayName", "label", "caption", "quote",
-    "headline", "content", "tooltip", "buttonText", "question", "answer",
+NON_DISPLAY_KEYS = {
+    "id", "path", "nameindatabase", "storypacks", "notes", "guid",
+    "key", "variable", "condition", "instruction", "tag", "scene",
 }
 
 EXCLUDED_LOCAIDS = {"X", "SSAO"}
@@ -66,10 +65,30 @@ EXCLUDED_LOCAIDS = {"X", "SSAO"}
 _STATE = {
     "loaded": False,
     "translations": {},
-    "bundle_map": {},
-    "ui_targets": {},
-    "locaid_targets": {},
+    "ta_map": {},
+    "ui_map": {},
+    "locaid_map": {},
 }
+
+
+def _index_by_bundle(data, allowed_ta_only=False):
+    out = {}
+    if isinstance(data, dict):
+        for b, pids in data.items():
+            out[b] = set(pids) if isinstance(pids, list) else set()
+        return out
+    if isinstance(data, list):
+        for item in data:
+            if not isinstance(item, dict):
+                continue
+            b = item.get("bundle")
+            pid = item.get("path_id")
+            if not b or pid is None:
+                continue
+            if allowed_ta_only and not _is_allowed_text_asset(item.get("name", "")):
+                continue
+            out.setdefault(b, set()).add(pid)
+    return out
 
 
 def init_assets(assets_dir: str) -> str:
@@ -79,20 +98,20 @@ def init_assets(assets_dir: str) -> str:
     with open(os.path.join(assets_dir, "translations_cache.json"), "r", encoding="utf-8") as f:
         _STATE["translations"] = json.load(f)
     with open(os.path.join(assets_dir, "bundle_map.json"), "r", encoding="utf-8") as f:
-        _STATE["bundle_map"] = json.load(f)
+        _STATE["ta_map"] = _index_by_bundle(json.load(f), allowed_ta_only=True)
     with open(os.path.join(assets_dir, "ui_targets.json"), "r", encoding="utf-8") as f:
-        _STATE["ui_targets"] = json.load(f)
+        _STATE["ui_map"] = _index_by_bundle(json.load(f))
     with open(os.path.join(assets_dir, "locaid_targets.json"), "r", encoding="utf-8") as f:
-        _STATE["locaid_targets"] = json.load(f)
+        _STATE["locaid_map"] = _index_by_bundle(json.load(f))
 
     _STATE["loaded"] = True
     return f"loaded:{len(_STATE['translations'])}"
 
 
 def get_target_bundles() -> list:
-    targets = set(_STATE["bundle_map"].keys())
-    targets.update(_STATE["ui_targets"].keys())
-    targets.update(_STATE["locaid_targets"].keys())
+    targets = set(_STATE["ta_map"].keys())
+    targets.update(_STATE["ui_map"].keys())
+    targets.update(_STATE["locaid_map"].keys())
     return sorted(
         b for b in targets
         if not b.endswith("data.unity3d") and not b.endswith("datapack.unity3d")
@@ -158,9 +177,13 @@ def _translate_value(val: str, is_title: bool = False) -> str:
 def _patch_json_node(node):
     if isinstance(node, dict):
         for k, v in node.items():
-            if isinstance(v, str) and k in DISPLAY_FIELDS:
-                is_title = k in {"title", "subtitle", "header", "headline", "name", "displayName"}
-                node[k] = _translate_value(v, is_title=is_title)
+            kl = k.lower()
+            if kl in NON_DISPLAY_KEYS:
+                continue
+            if isinstance(v, str):
+                if v in _STATE["translations"]:
+                    is_title = any(w in kl for w in ("title", "header", "name", "label"))
+                    node[k] = _translate_value(v, is_title=is_title)
             elif isinstance(v, (dict, list)):
                 _patch_json_node(v)
     elif isinstance(node, list):
@@ -188,21 +211,17 @@ def patch_bundle(bundle_bytes: bytes, bundle_key: str) -> bytes:
     env = UnityPy.load(raw)
     modified = False
 
-    ui_path_ids = set(_STATE["ui_targets"].get(bundle_key, []))
-    locaid_path_ids = set(_STATE["locaid_targets"].get(bundle_key, []))
-    has_text_assets = bundle_key in _STATE["bundle_map"]
+    ta_path_ids = _STATE["ta_map"].get(bundle_key, set())
+    ui_path_ids = _STATE["ui_map"].get(bundle_key, set())
+    locaid_path_ids = _STATE["locaid_map"].get(bundle_key, set())
 
     for obj in env.objects:
-        if obj.type.name == "TextAsset" and has_text_assets:
+        if obj.type.name == "TextAsset" and obj.path_id in ta_path_ids:
             data = obj.read()
             asset_name = getattr(data, "m_Name", "")
             if _is_allowed_text_asset(asset_name):
                 script_bytes = data.m_Script
-                if isinstance(script_bytes, bytes):
-                    text_str = script_bytes.decode("utf-8", errors="ignore")
-                else:
-                    text_str = str(script_bytes)
-
+                text_str = script_bytes.decode("utf-8", errors="ignore") if isinstance(script_bytes, bytes) else str(script_bytes)
                 try:
                     parsed = json.loads(text_str)
                     _patch_json_node(parsed)
