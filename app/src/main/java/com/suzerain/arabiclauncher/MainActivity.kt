@@ -234,7 +234,6 @@ class MainActivity : AppCompatActivity() {
         withContext(Dispatchers.Main) {
             setBusy(false)
             btnInstall.visibility = View.VISIBLE
-            installApk(signedApk)
         }
     }
 

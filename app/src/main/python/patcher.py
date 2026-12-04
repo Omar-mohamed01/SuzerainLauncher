@@ -241,7 +241,13 @@ def patch_bundle(bundle_bytes: bytes, bundle_key: str) -> bytes:
                 new_text = json.dumps(parsed, ensure_ascii=False)
                 del parsed
                 gc.collect()
-                data.m_Script = new_text.encode("utf-8") if isinstance(script_bytes, bytes) else new_text
+                new_bytes = new_text.encode("utf-8")
+                if hasattr(data, "script"):
+                    data.script = new_bytes
+                try:
+                    data.m_Script = new_bytes if isinstance(script_bytes, bytes) else new_text
+                except Exception:
+                    pass
                 del new_text
                 data.save()
                 modified = True
