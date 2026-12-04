@@ -221,33 +221,25 @@ def patch_bundle(bundle_bytes: bytes, bundle_key: str) -> bytes:
             asset_name = getattr(data, "m_Name", "")
             if _is_allowed_text_asset(asset_name):
                 script_bytes = data.m_Script
-                text_str = script_bytes.decode("utf-8", errors="ignore") if isinstance(script_bytes, bytes) else str(script_bytes)
-                del text_str
-                gc.collect()
-                # إعادة قراءة النص فقط عند الحاجة لتقليل الرام
-                s_bytes = data.m_Script
-                s_str = (s_bytes.decode("utf-8", errors="ignore") if isinstance(s_bytes, bytes) else str(s_bytes)).lstrip("\ufeff \t\r\n")
+                is_bin = isinstance(script_bytes, (bytes, bytearray, memoryview))
+                s_str = (bytes(script_bytes).decode("utf-8", errors="ignore") if is_bin else str(script_bytes)).lstrip("\ufeff \t\r\n")
                 if not s_str.startswith(("{", "[")):
-                    del s_bytes, s_str
+                    del s_str
                     continue
                 try:
                     parsed = json.loads(s_str)
                 except json.JSONDecodeError:
-                    del s_bytes, s_str
+                    del s_str
                     continue
                 del s_str
-                del s_bytes
-                _patch_json_node(parsed)
+                                _patch_json_node(parsed)
                 new_text = json.dumps(parsed, ensure_ascii=False)
                 del parsed
                 gc.collect()
                 new_bytes = new_text.encode("utf-8")
+                data.m_Script = new_bytes if is_bin else new_text
                 if hasattr(data, "script"):
                     data.script = new_bytes
-                try:
-                    data.m_Script = new_bytes if isinstance(script_bytes, bytes) else new_text
-                except Exception:
-                    pass
                 del new_text
                 data.save()
                 modified = True
