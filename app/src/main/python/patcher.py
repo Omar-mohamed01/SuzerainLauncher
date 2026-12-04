@@ -232,7 +232,7 @@ def patch_bundle(bundle_bytes: bytes, bundle_key: str) -> bytes:
                     del s_str
                     continue
                 del s_str
-                                _patch_json_node(parsed)
+                _patch_json_node(parsed)
                 new_text = json.dumps(parsed, ensure_ascii=False)
                 del parsed
                 gc.collect()
