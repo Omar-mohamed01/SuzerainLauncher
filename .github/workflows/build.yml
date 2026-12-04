@@ -24,13 +24,16 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Vendor UnityPy (Pure Python) into app/src/main/python
+      - name: Vendor UnityPy (Pure Python) & Verify Imports
         run: |
           mkdir -p /tmp/upy
           pip download --no-deps --no-binary :all: UnityPy==1.10.18 -d /tmp/upy
           tar -xzf /tmp/upy/*.tar.gz -C /tmp/upy
           rm -rf app/src/main/python/UnityPy
           cp -r /tmp/upy/*/UnityPy app/src/main/python/UnityPy
+          python -m venv /tmp/test_venv
+          /tmp/test_venv/bin/pip install --quiet lz4 brotli pillow fsspec attrs tabulate arabic-reshaper python-bidi==0.4.2
+          PYTHONPATH=app/src/main/python /tmp/test_venv/bin/python -c "import patcher; print(patcher.fix_ar('Test <br> {0}'))"
 
       - name: Accept Android SDK Licenses & Install SDK 34
         run: |

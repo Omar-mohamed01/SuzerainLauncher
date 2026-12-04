@@ -4,6 +4,12 @@ import os
 import re
 import textwrap
 
+import sys
+import types
+for _opt in ("etcpak", "texture2ddecoder", "astc_encoder", "pyfmodex", "fmod_toolkit"):
+    if _opt not in sys.modules:
+        sys.modules[_opt] = types.ModuleType(_opt)
+
 import UnityPy
 import arabic_reshaper
 from bidi.algorithm import get_display

@@ -55,6 +55,7 @@ chaquopy {
             install("pillow")
             install("fsspec")
             install("attrs")
+            install("tabulate")
             install("arabic-reshaper")
             install("python-bidi==0.4.2")
         }
