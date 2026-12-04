@@ -50,7 +50,9 @@ chaquopy {
     defaultConfig {
         version = "3.11"
         pip {
-            install("UnityPy")
+            install("lz4")
+            install("brotli")
+            install("pillow")
             install("arabic-reshaper")
             install("python-bidi==0.4.2")
         }
