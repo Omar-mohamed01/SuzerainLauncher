@@ -8,7 +8,6 @@ import UnityPy
 import arabic_reshaper
 from bidi.algorithm import get_display
 
-# القواعد الصارمة: الملفات الممنوع تعديلها نهائياً
 FORBIDDEN_TEXT_ASSETS = {
     "FlowConditionData",
     "FlowInstructionData",
@@ -22,7 +21,6 @@ FORBIDDEN_TEXT_ASSETS = {
     "_Variables",
 }
 
-# أسماء TextAsset المعتمدة للترجمة
 ALLOWED_TEXT_ASSET_PREFIXES = (
     "FlowDialogueFragmentData",
     "NewsData",
@@ -51,7 +49,6 @@ ALLOWED_TEXT_ASSET_PREFIXES = (
     "SummaryData",
 )
 
-# حقول العرض المسموح تعديلها داخل JSON الخاص بـ TextAsset
 DISPLAY_FIELDS = {
     "title", "subtitle", "text", "description", "summary", "header",
     "body", "name", "displayName", "label", "caption", "quote",
@@ -90,7 +87,6 @@ def get_target_bundles() -> list:
     targets = set(_STATE["bundle_map"].keys())
     targets.update(_STATE["ui_targets"].keys())
     targets.update(_STATE["locaid_targets"].keys())
-    # استبعاد data.unity3d و datapack.unity3d تماماً
     return sorted(
         b for b in targets
         if not b.endswith("data.unity3d") and not b.endswith("datapack.unity3d")
@@ -101,13 +97,9 @@ def fix_ar(text: str, is_title: bool = False) -> str:
     if not text or not isinstance(text, str):
         return text
 
-    # 1. تحويل <br> إلى 
- وحذف وسوم <...>
-    cleaned = re.sub(r"<br\s*/?>", "
-", text, flags=re.IGNORECASE)
+    cleaned = re.sub(r"<br\s*/?>", "\n", text, flags=re.IGNORECASE)
     cleaned = re.sub(r"</?[a-zA-Z][^>]*>", "", cleaned)
 
-    # 2. حماية المتغيرات {...} باستبدالها مؤقتاً بـ chr(0xE000 + i)
     placeholders = []
 
     def _protect(match):
@@ -117,11 +109,9 @@ def fix_ar(text: str, is_title: bool = False) -> str:
 
     protected = re.sub(r"\{[^{}]+\}", _protect, cleaned)
 
-    # 3. تقطيع السطور بعرض 48 للفقرات و120 للعناوين
     width = 120 if is_title else 48
     wrapped_lines = []
-    for paragraph in protected.split("
-"):
+    for paragraph in protected.split("\n"):
         if not paragraph.strip():
             wrapped_lines.append("")
         else:
@@ -134,7 +124,6 @@ def fix_ar(text: str, is_title: bool = False) -> str:
                 ) or [""]
             )
 
-    # 4. تطبيق reshape ثم get_display لكل سطر على حدة
     bidi_lines = []
     for line in wrapped_lines:
         if not line:
@@ -143,10 +132,8 @@ def fix_ar(text: str, is_title: bool = False) -> str:
         reshaped = arabic_reshaper.reshape(line)
         bidi_lines.append(get_display(reshaped))
 
-    result = "
-".join(bidi_lines)
+    result = "\n".join(bidi_lines)
 
-    # 5. استعادة المتغيرات {...}
     for idx, original_var in enumerate(placeholders):
         result = result.replace(chr(0xE000 + idx), original_var)
 
@@ -185,7 +172,6 @@ def _is_allowed_text_asset(name: str) -> bool:
 
 
 def patch_bundle(bundle_bytes: bytes, bundle_key: str) -> bytes:
-    """يعدل حزمة واحدة فقط ويعيد بايتات الحزمة المضغوطة بـ lz4."""
     if not _STATE["loaded"]:
         raise RuntimeError("Assets not initialized")
 
@@ -231,7 +217,6 @@ def patch_bundle(bundle_bytes: bytes, bundle_key: str) -> bytes:
             except Exception:
                 continue
 
-            # TextMeshProUGUI الصريح فقط
             if pid in ui_path_ids and all(k in tree for k in ("m_fontAsset", "m_fontSize", "m_text")):
                 orig = tree.get("m_text", "")
                 new_val = _translate_value(orig, is_title=False)
@@ -240,7 +225,6 @@ def patch_bundle(bundle_bytes: bytes, bundle_key: str) -> bytes:
                     obj.save_typetree(tree)
                     modified = True
 
-            # locaId + textMeshProUGUI فقط
             elif pid in locaid_path_ids and "locaId" in tree and "textMeshProUGUI" in tree:
                 loca = tree.get("locaId", "")
                 if loca and loca not in EXCLUDED_LOCAIDS:
