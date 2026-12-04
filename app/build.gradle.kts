@@ -53,6 +53,8 @@ chaquopy {
             install("lz4")
             install("brotli")
             install("pillow")
+            install("fsspec")
+            install("attrs")
             install("arabic-reshaper")
             install("python-bidi==0.4.2")
         }
