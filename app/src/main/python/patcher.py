@@ -226,7 +226,16 @@ def patch_bundle(bundle_bytes: bytes, bundle_key: str) -> bytes:
                 gc.collect()
                 # إعادة قراءة النص فقط عند الحاجة لتقليل الرام
                 s_bytes = data.m_Script
-                parsed = json.loads(s_bytes.decode("utf-8", errors="ignore") if isinstance(s_bytes, bytes) else str(s_bytes))
+                s_str = (s_bytes.decode("utf-8", errors="ignore") if isinstance(s_bytes, bytes) else str(s_bytes)).lstrip("\ufeff \t\r\n")
+                if not s_str.startswith(("{", "[")):
+                    del s_bytes, s_str
+                    continue
+                try:
+                    parsed = json.loads(s_str)
+                except json.JSONDecodeError:
+                    del s_bytes, s_str
+                    continue
+                del s_str
                 del s_bytes
                 _patch_json_node(parsed)
                 new_text = json.dumps(parsed, ensure_ascii=False)
