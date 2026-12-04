@@ -28,9 +28,9 @@ jobs:
         run: |
           mkdir -p /tmp/upy
           pip download --no-deps --no-binary :all: UnityPy==1.10.18 -d /tmp/upy
-          tar -xzf /tmp/upy/UnityPy-*.tar.gz -C /tmp/upy
+          tar -xzf /tmp/upy/*.tar.gz -C /tmp/upy
           rm -rf app/src/main/python/UnityPy
-          cp -r /tmp/upy/UnityPy-*/UnityPy app/src/main/python/UnityPy
+          cp -r /tmp/upy/*/UnityPy app/src/main/python/UnityPy
 
       - name: Accept Android SDK Licenses & Install SDK 34
         run: |
